@@ -87,4 +87,4 @@ Teks ASCII diakhiri `\n`: `SAFE`, `DROWSY`, `NONE`. Python mengirim saat status 
 - Library: OpenCV, NumPy, pySerial, LiquidCrystal I2C (Arduino).
 
 ## 10. Identitas
-Nama: ____________  NIM: ____________  Mata Kuliah: Pengolahan Citra Digital  Dosen: ____________
+Nama: Alfi Syahrin Ramadan  NIM: 241011400317  Mata Kuliah: Pengolahan Citra Digital  Dosen: HARDIANSYAH S.Kom., M.M., M.Kom.
